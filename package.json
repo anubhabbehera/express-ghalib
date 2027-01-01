@@ -12,6 +12,6 @@
     "site:verify": "node site/build.mjs --strict && node site/check.mjs"
   },
   "devDependencies": {
-    "marked": "^18.3.0"
+    "marked": "^18.4.5"
   }
 }
